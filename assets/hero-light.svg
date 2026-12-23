@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 296" width="840" height="296" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Muhammed Hany profile and scope ledger</title>
+  <desc id="hero-desc">Independent software builder across cloud platforms, commerce engineering, desktop apps, and developer tooling.</desc>
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="839" height="295" rx="10" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#hero-clip)">
+    <rect x="0" y="0" width="352" height="252" fill="#faf8f4" />
+    <rect x="0" y="252" width="352" height="44" fill="#e8e6e1" />
+    <rect x="352" y="0" width="488" height="296" fill="#f2f0ec" />
+    <rect x="352" y="0" width="488" height="44" fill="#faf8f4" />
+    <line x1="352" y1="0" x2="352" y2="296" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="0" y1="188" x2="352" y2="188" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="0" y1="252" x2="352" y2="252" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="352" y1="44" x2="840" y2="44" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="352" y1="107" x2="840" y2="107" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="352" y1="170" x2="840" y2="170" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <line x1="352" y1="233" x2="840" y2="233" stroke="#d3d1cb" stroke-width="1" shape-rendering="crispEdges" />
+    <text x="28" y="64" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="30" font-weight="500" letter-spacing="-0.03em" fill="#17130f">Muhammed Hany</text>
+    <text x="28" y="98" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="400" letter-spacing="0" fill="#3c3733">Independent builder across cloud</text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="400" letter-spacing="0" fill="#3c3733">systems, commerce, desktop apps,</text>
+    <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="400" letter-spacing="0" fill="#3c3733">and AI tooling</text>
+    <text x="28" y="210" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="12" font-weight="400" letter-spacing="0" fill="#625c58">Location</text>
+    <text x="28" y="228" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="500" letter-spacing="0" fill="#17130f">Egypt</text>
+    <text x="148" y="210" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="12" font-weight="400" letter-spacing="0" fill="#625c58">GitHub</text>
+    <text x="148" y="228" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, ui-monospace, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0" style="font-variant-numeric: tabular-nums" fill="#116bb5">@mandour-hany</text>
+    <text x="28" y="278" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0" fill="#a15c00">Focus</text>
+    <text x="80" y="278" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">End-to-end production software</text>
+    <text x="372" y="27" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0" fill="#625c58">Id</text>
+    <text x="416" y="27" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0" fill="#625c58">Domain</text>
+    <text x="552" y="27" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0" fill="#625c58">Primary focus</text>
+    <text x="372" y="70" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, ui-monospace, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0" style="font-variant-numeric: tabular-nums" fill="#116bb5">01</text>
+    <text x="416" y="70" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="0" fill="#17130f">Cloud systems</text>
+    <text x="552" y="70" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">Multi-tenant web platforms, APIs,</text>
+    <text x="552" y="88" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">and managed PostgreSQL</text>
+    <text x="372" y="133" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, ui-monospace, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0" style="font-variant-numeric: tabular-nums" fill="#116bb5">02</text>
+    <text x="416" y="133" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="0" fill="#17130f">Commerce</text>
+    <text x="552" y="133" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">Zero-build storefronts, custom apps,</text>
+    <text x="552" y="151" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">and bidirectional catalog sync</text>
+    <text x="372" y="196" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, ui-monospace, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0" style="font-variant-numeric: tabular-nums" fill="#116bb5">03</text>
+    <text x="416" y="196" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="0" fill="#17130f">Desktop &amp; edge</text>
+    <text x="552" y="196" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">Offline-capable desktop clients,</text>
+    <text x="552" y="214" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">background sync, and edge workers</text>
+    <text x="372" y="259" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, ui-monospace, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0" style="font-variant-numeric: tabular-nums" fill="#116bb5">04</text>
+    <text x="416" y="259" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="0" fill="#17130f">AI &amp; automation</text>
+    <text x="552" y="259" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">Local MCP servers, protocol bridges,</text>
+    <text x="552" y="277" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#3c3733">and repeatable agent workflows</text>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="295" rx="10" fill="none" stroke="#d3d1cb" stroke-width="1" />
+</svg>

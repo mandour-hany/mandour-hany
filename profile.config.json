@@ -1,0 +1,119 @@
+{
+  "name": "Muhammed Hany",
+  "handle": "@mandour-hany",
+  "location": "Egypt",
+  "bio": "Independent software builder across cloud platforms, commerce engineering, desktop apps, and developer tooling.",
+  "heroSubtitleLines": [
+    "Independent builder across cloud",
+    "systems, commerce, desktop apps,",
+    "and AI tooling"
+  ],
+  "focusLabel": "Focus",
+  "focusText": "End-to-end production software",
+  "links": [],
+  "domains": [
+    {
+      "id": "01",
+      "domain": "Cloud systems",
+      "scopeLines": [
+        "Multi-tenant web platforms, APIs,",
+        "and managed PostgreSQL"
+      ]
+    },
+    {
+      "id": "02",
+      "domain": "Commerce",
+      "scopeLines": [
+        "Zero-build storefronts, custom apps,",
+        "and bidirectional catalog sync"
+      ]
+    },
+    {
+      "id": "03",
+      "domain": "Desktop & edge",
+      "scopeLines": [
+        "Offline-capable desktop clients,",
+        "background sync, and edge workers"
+      ]
+    },
+    {
+      "id": "04",
+      "domain": "AI & automation",
+      "scopeLines": [
+        "Local MCP servers, protocol bridges,",
+        "and repeatable agent workflows"
+      ]
+    }
+  ],
+  "systemsTitle": "Systems map",
+  "systemsSubtitle": "Four layers built end to end",
+  "layers": [
+    {
+      "id": "L1",
+      "title": "Interfaces",
+      "items": [
+        "Next.js & React",
+        "Shopify Liquid",
+        "Desktop clients",
+        "Responsive PWA"
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Services & edge",
+      "items": [
+        "TypeScript & Node.js",
+        "Hono & CF Workers",
+        "GraphQL & REST APIs",
+        "Webhook pipelines"
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "Data & cloud",
+      "items": [
+        "PostgreSQL & D1",
+        "AWS (CDK, S3, Lambda)",
+        "Supabase & Neon",
+        "Auth & RBAC"
+      ]
+    },
+    {
+      "id": "L4",
+      "title": "Tooling & AI",
+      "items": [
+        "Local MCP servers",
+        "Python & C",
+        "Browser automation",
+        "Reverse engineering"
+      ]
+    }
+  ],
+  "approachLabel": "Approach",
+  "approachText": "Single-owner delivery from schema and APIs to interface craft and deployment",
+  "whatIBuild": [
+    {
+      "domain": "Cloud & web platforms",
+      "detail": "Multi-tenant applications, server-side BFF APIs, role-based access control, and managed PostgreSQL data models"
+    },
+    {
+      "domain": "Commerce & storefronts",
+      "detail": "High-performance Shopify OS 2.0 storefronts, custom Admin API integrations, and real-time catalog and inventory synchronization"
+    },
+    {
+      "domain": "Desktop & edge systems",
+      "detail": "Offline-resilient desktop software, local-first state sync, and low-latency edge workers with relational persistence"
+    },
+    {
+      "domain": "AI tooling & automation",
+      "detail": "Local MCP servers, protocol bridges, deterministic build tooling, and workflow automation for everyday engineering"
+    }
+  ],
+  "workingPrinciples": [
+    "Full-stack ownership from database schema and API contracts to interface craft and deployment.",
+    "Lean runtime footprints focused on real latency, accessibility, and predictable state over framework bloat.",
+    "Practical automation and local-first tools built around real operational bottlenecks.",
+    "Private, structured delivery across production systems without unnecessary external dependencies."
+  ],
+  "privateNotice": "Most production work lives in private repositories. Reach out via GitHub for collaboration or technical inquiries."
+}
