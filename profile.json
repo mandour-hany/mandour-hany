@@ -1,0 +1,35 @@
+{
+  "username": "mandour-hany",
+  "name": "Muhammed Hany",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Software Builder",
+    "Full-Stack & Cloud",
+    "AI & Automation"
+  ],
+  "chips": [
+    "@mandour-hany",
+    "Egypt"
+  ],
+  "headlines": [
+    "Building clean, reliable software end to end.",
+    "Web platforms, cloud systems, and practical AI.",
+    "Focused on craft, speed, and real-world utility."
+  ],
+  "about": "Independent software builder working across web applications, cloud platforms, e-commerce, and AI tooling. Focused on simple, dependable products built from idea to production.",
+  "now": "Shipping private production software across web, cloud, and AI.",
+  "links": [],
+  "projects": [],
+  "tools": [
+    "ts",
+    "js",
+    "react",
+    "nextjs",
+    "nodejs",
+    "py",
+    "postgres",
+    "aws",
+    "cloudflare",
+    "docker"
+  ]
+}

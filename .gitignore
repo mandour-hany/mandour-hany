@@ -1,5 +1,6 @@
 preview/
 docs/
+scripts/__pycache__/
 .tmp/
 *.png
 node_modules/
